@@ -50,4 +50,6 @@ Parts were printed in PLA+ on an AnkerMake M5C and sliced in OrcaSlicer. G-code 
 - HTD5 pulleys edited from a [public Onshape model](https://cad.onshape.com/documents/0d1f2bd24007952b3af1f556)
 - NEMA 23 motor model from [GrabCAD](https://grabcad.com/library/23hs8430b-nema23-1)
 
-Everything else was designed by Dan Abu Reish.
+***These files are public and can be found through the links***
+
+Everything else was designed by myself (Dan Abu Reish).
