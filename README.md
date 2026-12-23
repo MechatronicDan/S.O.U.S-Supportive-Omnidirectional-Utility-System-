@@ -4,7 +4,7 @@
 
 Third-year individual project, MEng Mechatronic Engineering, University of Southampton.
 
-![Drive test rig: a NEMA 23 motor driving a printed pulley through a belt, on the modular breadboard](rig.jpg)
+<img src="rig.jpg" alt="Drive test rig: a NEMA 23 motor driving a printed pulley through a belt" width="50%">
 
 ## Status
 
